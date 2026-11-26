@@ -1,0 +1,11 @@
+{
+  "name": "trustytails-root",
+  "version": "1.0.0",
+  "description": "TrustyTails - Modern Two-Sided Pet-Care Marketplace",
+  "private": true,
+  "scripts": {
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "seed": "cd server && npm run seed"
+  }
+}
